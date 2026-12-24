@@ -1,0 +1,1214 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Victor Camara — Étudiant en Génie Logiciel | Développement Web & Full-Stack</title>
+  <meta name="description" content="Victor Camara, étudiant en Génie Logiciel à l’UGANC (Conakry) : projets, compétences et services en développement web et full-stack." />
+  <meta name="keywords" content="Victor Camara, Génie Informatique, Cybersécurité, Big Data, Intelligence Artificielle, Conakry, Guinée, Portfolio" />
+  <meta name="author" content="Victor Camara" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- ============================================================
+       URL CANONIQUE
+       Évite le contenu dupliqué pour les moteurs de recherche
+  ============================================================ -->
+  <link rel="canonical" href="https://victor-camara.vercel.app/" />
+
+  <!-- ============================================================
+       OPEN GRAPH (Facebook, LinkedIn, WhatsApp...)
+  ============================================================ -->
+  <meta property="og:title" content="Victor Camara — Étudiant en Génie Logiciel | Développement Web & Full-Stack" />
+  <meta property="og:description" content="Victor Camara, étudiant en Génie Logiciel à l’UGANC (Conakry) : projets, compétences et services en développement web et full-stack." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://victor-camara.vercel.app/" />
+  <meta property="og:image" content="https://victor-camara.vercel.app/assets/images/profile.jpg" />
+  <meta property="og:image:width" content="512" />
+  <meta property="og:image:height" content="512" />
+  <meta property="og:locale" content="fr_FR" />
+  <meta property="og:site_name" content="Victor Camara — Portfolio" />
+
+  <!-- ============================================================
+       TWITTER CARD
+  ============================================================ -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Victor Camara — Génie Informatique" />
+  <meta name="twitter:description" content="Victor Camara, étudiant en Génie Logiciel à l’UGANC (Conakry) : projets, compétences et services en développement web et full-stack." />
+  <meta name="twitter:image" content="https://victor-camara.vercel.app/assets/images/profile.jpg" />
+
+  <!-- ============================================================
+       FAVICON
+       favicon.ico → ancien navigateurs / standard universel
+       favicon-32.png → navigateurs modernes haute résolution
+  ============================================================ -->
+  <link rel="icon" href="assets/icons/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png" />
+
+  <!-- ============================================================
+       PWA — Progressive Web App
+  ============================================================ -->
+  <link rel="manifest" href="manifest.json" />
+  <meta name="theme-color" content="#102A43" />
+
+  <!-- iOS / Safari : installation en plein écran -->
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Victor Portfolio" />
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/icons/apple-touch-icon.png" />
+
+  <!-- Android / Chrome -->
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="application-name" content="Victor Portfolio" />
+
+  <!-- Microsoft / Edge tiles -->
+  <meta name="msapplication-TileColor" content="#102A43" />
+  <meta name="msapplication-TileImage" content="assets/icons/icon-192.png" />
+  <meta name="msapplication-config" content="none" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['Bricolage Grotesque', 'sans-serif'],
+            body: ['Source Sans 3', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  
+<script>var t;try{t=localStorage.getItem('theme')}catch(e){}document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')</script>
+<style>
+:root{--sky:#87CEEB;--navy:#102A43;--white:#FFFFFF;--light:#F3F6F8;--gray:#64748B;--bg:#FFFFFF;--alt:#F3F6F8;--text:#102A43;--electric:#102A43;--text-h:#102A43;--text-b:#102A43}
+:root[data-theme=dark]{--bg:#102A43;--alt:#102A43;--text:#FFFFFF;--electric:#87CEEB;--text-h:#FFFFFF;--text-b:#FFFFFF}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font:400 1.05rem/1.7 'Source Sans 3',system-ui,sans-serif;background:var(--bg);color:var(--text);overflow-x:clip;overflow-wrap:anywhere}
+h1,h2,h3,h4,.font-display{font-family:'Bricolage Grotesque',system-ui,sans-serif;color:var(--text);line-height:1.15;letter-spacing:-.02em}a{color:inherit;text-decoration:none}
+section{padding:clamp(3.5rem,8vw,6.5rem) 0!important;scroll-margin-top:72px;background:var(--bg)!important}section.slt{background:var(--alt)!important}
+section h2{font-size:clamp(1.9rem,4.5vw,3rem)!important;max-width:20ch;margin-bottom:2.5rem!important}.text-center h2{margin-inline:auto}.slabel,.dv,.sec-div{display:none}
+#nav{background:var(--bg);border-bottom:1px solid var(--gray);padding-block:.75rem!important}#nav.scr{box-shadow:0 4px 16px #102A431A}
+.nl{font-size:.95rem;font-weight:600;padding:.35rem 0;border-bottom:2px solid transparent}.nl:hover,.nl.act{border-color:var(--sky)}
+#ham span{background:var(--text)!important}#theme{min-width:44px;min-height:44px;margin-left:auto;background:none;border:0;color:var(--text);cursor:pointer}#mob{overflow-y:auto}#mob.open,#mob[style]{max-width:100%}
+.btn-p,.btn-o,.btn-g,.fbtn,#pwa-install-btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:46px;padding:.65rem 1.3rem;border-radius:999px;border:1px solid var(--navy);font-weight:600;cursor:pointer;transition:background .2s,transform .2s}
+.btn-p,.fbtn[aria-pressed=true]{background:var(--navy);color:#FFFFFF}.btn-o,.btn-g,.fbtn,#pwa-install-btn{background:transparent;color:var(--text);border-color:var(--gray)}
+.btn-p:hover,.btn-o:hover,.btn-g:hover{background:var(--sky);color:var(--navy);transform:translateY(-2px)}
+[data-theme=dark] :is(.btn-p,.fbtn[aria-pressed=true]){background:var(--sky);border-color:var(--sky);color:var(--navy)}
+#home{min-height:0!important;padding-top:8rem!important;background:var(--alt)!important}#home h1{font-size:clamp(3rem,9vw,5.5rem);margin:0 0 1rem}#home h1 span{display:inline;font-size:inherit!important}
+.eyebrow{display:inline-block;background:var(--sky);color:var(--navy);border-radius:999px;padding:.3rem 1rem;font-weight:600;font-size:.95rem}
+.vision{font:700 clamp(1.35rem,3vw,1.9rem)/1.3 'Bricolage Grotesque',sans-serif;margin:1rem 0}
+.hstat{border-left:3px solid var(--sky);padding:.25rem 1rem;text-align:left}
+.photo-wrap{position:relative;width:min(340px,78vw);aspect-ratio:4/5}.photo-ring1{position:absolute;inset:18px -14px -14px 18px;background:var(--sky);border-radius:24px}.photo-ring2{display:none}
+.photo-inner{position:relative;width:100%;height:100%;border-radius:24px;overflow:hidden;background:var(--navy)}.photo-inner img{width:100%;height:100%;object-fit:cover}.photo-ph{display:none;height:100%;flex-direction:column;align-items:center;justify-content:center;color:#FFFFFF}
+.card,.cert-card{background:var(--bg);border:1px solid var(--gray);border-radius:20px;padding:1.75rem;overflow:hidden}.cert-card{padding:0}.cert-card>div{padding:1.5rem}.cert-head{background:var(--navy);color:#FFFFFF}.cert-head *{color:#FFFFFF}
+.ib{display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;background:var(--sky);color:var(--navy);border-radius:12px}
+.badge,.stag{display:inline-block;border:1px solid var(--gray);border-radius:999px;padding:.2rem .8rem;font-size:.9rem}
+.tl-line{background:var(--sky)!important}.tl-item{position:relative}
+.proj{display:block;border:1px solid var(--gray);border-radius:24px;padding:clamp(1.5rem,4vw,3rem);margin-bottom:1.5rem;background:var(--bg)}.proj.feat{background:var(--navy);color:#FFFFFF;border-color:var(--sky)}.proj.feat h3{color:#FFFFFF;font-size:clamp(2.2rem,6vw,4rem)!important}.proj.feat .badge{border-color:var(--sky);color:var(--sky)}.proj[hidden]{display:none}
+.crow{border:1px solid var(--gray);border-radius:14px;padding:.8rem}.finput{width:100%;background:var(--bg);color:var(--text);border:1px solid var(--gray);border-radius:12px;padding:.8rem 1rem;font:inherit}.finput.err{border:3px solid var(--electric)}.flabel{font-weight:600}
+#btt{position:fixed;right:1rem;bottom:calc(1rem + env(safe-area-inset-bottom,0px));width:46px;height:46px;border-radius:50%;background:var(--navy);color:#FFFFFF;border:1px solid var(--sky);opacity:0;pointer-events:none;z-index:40}#btt.show{opacity:1;pointer-events:auto}
+#ios-install-hint{display:none}#ios-install-hint.show{display:block;position:fixed;inset:auto 1rem 1rem;background:var(--navy);color:#FFFFFF;padding:1rem;border-radius:14px;z-index:60}
+footer{background:var(--navy)!important;color:#FFFFFF}footer *{color:#FFFFFF}.flinks{display:flex;flex-wrap:wrap;gap:1.25rem;justify-content:center;margin-top:2rem;padding-top:1.5rem;border-top:1px solid var(--gray)}
+.rv,.rvl,.rvr{opacity:0;transform:translateY(16px);transition:opacity .5s,transform .5s}.in{opacity:1;transform:none}
+:focus-visible{outline:3px solid var(--sky);outline-offset:3px;box-shadow:0 0 0 6px var(--navy)}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.rv,.rvl,.rvr{opacity:1;transform:none}}
+
+/* En-tête plus soutenu et logos des formations */
+#home{background:#5BA9D0!important;color:#102A43}
+#home :is(h1,h1 span,p,.hstat,.hstat div,.hstat span,.fa-map-marker-alt,.fa-map-marker-alt+span){color:#102A43}
+#home .eyebrow{background:#FFFFFF}#home :is(.btn-o,.btn-g,#pwa-install-btn){background:#FFFFFF;color:#102A43;border-color:#102A43}
+#home .btn-p{background:#102A43;border-color:#102A43;color:#FFFFFF}#home :is(.btn-p,.btn-o,.btn-g):hover{background:#F3F6F8;color:#102A43}
+#home .hstat{border-color:#102A43}#home .photo-ring1{background:#FFFFFF}#home :focus-visible{outline-color:#102A43;box-shadow:0 0 0 6px #FFFFFF}
+.logos{display:inline-flex;gap:.4rem;flex-shrink:0;vertical-align:middle}.logo{width:44px;height:44px;object-fit:contain;background:#FFFFFF;border:1px solid #64748B;border-radius:10px;padding:6px}
+.fgrid{display:grid;gap:.75rem;margin-top:.5rem}.fcard{display:flex;flex-wrap:wrap;align-items:center;gap:.75rem;border:1px solid #64748B;border-radius:14px;padding:.9rem;font-size:.95rem}.fcard>div{flex:1;min-width:10rem}
+
+/* Contact : cinq cadres identiques */
+#contact .crow{display:flex;align-items:center;gap:1rem;width:100%;min-height:76px;margin:0 0 .75rem;padding:.8rem 1rem;border:1px solid #64748B;border-radius:14px}
+#contact .crow .ib{width:44px;height:44px}#contact .crow>div:last-child{min-width:0;flex:1;line-height:1.4}
+</style>
+</head>
+
+<body>
+
+<!-- ======================================================
+     NAVBAR
+====================================================== -->
+<nav id="nav" class="fixed top-0 left-0 right-0 z-50 px-6 py-4">
+  <div class="max-w-7xl mx-auto flex items-center justify-between">
+
+    <!-- Logo -->
+    <a href="#home" class="font-display font-extrabold text-xl">
+      Victor <span>Camara</span>
+    </a>
+
+    <!-- Desktop links -->
+    <div class="hidden lg:flex items-center gap-5">
+      <a href="#home"           class="nl">Accueil</a>
+      <a href="#profil"         class="nl">Profil</a>
+      <a href="#parcours"       class="nl">Parcours</a>
+      <a href="#competences"    class="nl">Compétences</a>
+      <a href="#ia"             class="nl">IA</a>
+      <a href="#projets" class="nl">Projets</a>
+<a href="#services" class="nl">Services</a>
+      <a href="#certifications" class="nl">Certifications</a>
+      <a href="#contact"        class="nl">Contact</a>
+      <!-- CV button — uses relative path compatible with GitHub Pages -->
+      <a id="nav-cv-btn" href="assets/cv/CV_Victor_Camara.pdf" download="CV_Victor_Camara.pdf"
+         class="btn-p py-2.5 px-5 text-xs">
+        <i class="fas fa-download"></i> CV
+      </a>
+    </div>
+
+    <!-- Hamburger -->
+    <button type="button" id="theme" aria-label="Changer de thème"><i class="fas fa-circle-half-stroke"></i></button>
+<button id="ham" class="lg:hidden flex flex-col gap-1.5 p-2" aria-label="Menu">
+      <span id="hb1" class="block w-5 h-0.5  transition-all duration-300"></span>
+      <span id="hb2" class="block w-5 h-0.5  transition-all duration-300"></span>
+      <span id="hb3" class="block w-5 h-0.5  transition-all duration-300"></span>
+    </button>
+  </div>
+
+  <!-- Mobile menu -->
+  <div id="mob" class="lg:hidden max-h-0 overflow-hidden transition-all duration-300">
+    <div class="flex flex-col gap-4 py-5 max-w-7xl mx-auto border-t  mt-3">
+      <a href="#home"           class="nl mob-lnk">Accueil</a>
+      <a href="#profil"         class="nl mob-lnk">Profil</a>
+      <a href="#parcours"       class="nl mob-lnk">Parcours</a>
+      <a href="#competences"    class="nl mob-lnk">Compétences</a>
+      <a href="#ia"             class="nl mob-lnk">IA Générative</a>
+      <a href="#projets" class="nl mob-lnk">Projets</a>
+<a href="#services" class="nl mob-lnk">Services</a>
+      <a href="#certifications" class="nl mob-lnk">Certifications</a>
+      <a href="#contact"        class="nl mob-lnk">Contact</a>
+      <a id="mob-cv-btn" href="assets/cv/CV_Victor_Camara.pdf" download="CV_Victor_Camara.pdf"
+         class="btn-p w-fit mt-1">
+        <i class="fas fa-download"></i> Télécharger CV
+      </a>
+    </div>
+  </div>
+</nav>
+
+
+<!-- ======================================================
+     HERO
+====================================================== -->
+<section id="home" class="relative min-h-screen flex items-center pt-20 pb-16">
+  
+
+  <!-- Orbs -->
+  
+  
+
+  <div class="max-w-7xl mx-auto px-6 relative z-10 w-full">
+    <div class="flex flex-col-reverse lg:flex-row items-center gap-10 lg:gap-16">
+
+      <!-- Text -->
+      <div class="flex-1 text-center lg:text-left">
+
+        <div class="rv mb-5 flex items-center gap-2 justify-center lg:justify-start">
+          <span class="eyebrow">Étudiant en Génie Informatique, option Génie Logiciel</span>
+        </div>
+
+        <h1 class="font-display font-extrabold leading-none mb-4 rv d1">
+          <span class="block text-5xl sm:text-6xl lg:text-7xl">Victor</span>
+          <span class="block text-5xl sm:text-6xl lg:text-7xl">Camara</span>
+        </h1>
+
+        <div class="text-lg sm:text-xl font-medium mb-3 rv d2 min-h-8">
+          Étudiant en Génie Logiciel | Développement Web &amp; Full-Stack
+        </div>
+
+        <p class="vision rv d3">Apprendre, concevoir et construire des logiciels utiles aux besoins réels.</p>
+<p class="leading-relaxed max-w-lg mx-auto lg:mx-0 mb-2 rv d3">
+          Je conçois et développe des solutions numériques adaptées aux besoins réels. En Licence 4 à l’UGANC, je construis mes compétences avec l’envie de créer des applications utiles et d’explorer les nouvelles technologies.
+        </p>
+
+        <div class="flex items-center gap-2 justify-center lg:justify-start mb-7 rv d3">
+          <i class="fas fa-map-marker-alt"></i>
+          <span>Conakry, Guinée</span>
+        </div>
+
+        <!-- CTA buttons -->
+        <div class="flex flex-wrap gap-3 justify-center lg:justify-start rv d4">
+          <a href="#projets" class="btn-p"><i class="fas fa-code"></i> Découvrir mes projets</a>
+<a id="hero-cv-btn" href="assets/cv/CV_Victor_Camara.pdf" download="CV_Victor_Camara.pdf" class="btn-p">
+            <i class="fas fa-download"></i> Télécharger mon CV
+          </a>
+          <a href="#contact" class="btn-o">
+            <i class="fas fa-paper-plane"></i> Me contacter
+          </a>
+          <a href="https://github.com/victorcamara2003" target="_blank" rel="noopener" class="btn-g">
+            <i class="fab fa-github"></i> GitHub
+          </a>
+          <a href="https://www.linkedin.com/in/victor-camara-2818a3352" target="_blank" rel="noopener" class="btn-g">
+            <i class="fab fa-linkedin-in"></i> LinkedIn
+          </a>
+        </div>
+
+        <!-- Bouton d'installation PWA — masqué par défaut, affiché par JS si installable -->
+        <div id="pwa-install-wrap" class="hidden mt-4 flex justify-center lg:justify-start rv d4">
+          <button id="pwa-install-btn" type="button"
+            class="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg text-sm font-semibold transition-all"
+           >
+            <i class="fas fa-mobile-screen-button"></i>
+            Installer l'application
+          </button>
+        </div>
+
+        <!-- Stats -->
+        <div class="flex flex-wrap gap-3 justify-center lg:justify-start mt-9 rv d4">
+          <div class="hstat">
+            <div class="font-display font-bold text-2xl">15,69<span>/20</span></div>
+            <div class="text-xs mt-0.5">Moy. Baccalauréat</div>
+          </div>
+          <div class="hstat">
+            <div class="font-display font-bold text-2xl">UGANC</div><div class="text-xs mt-0.5">Conakry</div>
+          </div>
+          <div class="hstat">
+            <div class="font-display font-bold text-2xl">L<span>4</span></div>
+            <div class="text-xs mt-0.5">Génie Informatique</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Photo -->
+      <div class="flex-shrink-0 flex flex-col items-center gap-4 rvr">
+        <div class="photo-wrap">
+          <div class="photo-ring2"></div>
+          <div class="photo-ring1"></div>
+          <div class="photo-inner">
+            <!-- Replace assets/images/profile.jpg with your photo -->
+            <img src="assets/images/profile.jpg" alt="Victor Camara"
+              onerror="const l=['assets/images/profile.jpeg','assets/images/profile.png','assets/images/profile.JPG','assets/images/Profile.jpg','assets/images/profile.webp'];const i=+(this.dataset.i||0);if(i<l.length){this.dataset.i=i+1;this.src=l[i]}else{this.style.display='none';this.nextElementSibling.style.display='flex'}" />
+            <div class="photo-ph" style="display:none">VC</div>
+            
+          </div>
+        </div>
+        <!-- Social mini-links -->
+        <div class="flex gap-2">
+          <a href="https://github.com/victorcamara2003" target="_blank" rel="noopener"
+             class="w-9 h-9 rounded-lg flex items-center justify-center text-sm transition-all"
+            >
+            <i class="fab fa-github"></i>
+          </a>
+          <a href="https://www.linkedin.com/in/victor-camara-2818a3352" target="_blank" rel="noopener"
+             class="w-9 h-9 rounded-lg flex items-center justify-center text-sm transition-all"
+            >
+            <i class="fab fa-linkedin-in"></i>
+          </a>
+          <a href="mailto:victorcamara.tech@gmail.com"
+             class="w-9 h-9 rounded-lg flex items-center justify-center text-sm transition-all"
+            >
+            <i class="fas fa-envelope"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scroll hint -->
+  <div class="absolute bottom-7 left-1/2 -translate-x-1/2 flex flex-col items-center gap-1 animate-bounce">
+    <span>Défiler</span>
+    <i class="fas fa-chevron-down"></i>
+  </div>
+</section>
+
+
+<!-- ======================================================
+     PROFIL
+====================================================== -->
+<div class="sec-div"></div>
+<section id="profil" class="py-24 ">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="grid lg:grid-cols-2 gap-16 items-center">
+      <div class="rvl">
+        <div class="slabel mb-4">À propos de moi</div>
+        <h2 class="font-display font-bold text-4xl sm:text-5xl mb-3">
+          Mon <span class="gt">Profil</span>
+        </h2>
+        <div class="dv mb-7"></div>
+        <div class="space-y-4 leading-relaxed">
+          <p>Je suis étudiant en quatrième année de Licence en Génie Informatique, option Génie Logiciel, à l’Université Gamal Abdel Nasser de Conakry.</p><p>Le développement logiciel est au centre de mon parcours : comprendre un besoin, concevoir une application, puis l’améliorer. Je m’intéresse aussi aux réseaux, à la cybersécurité, à l’analyse de données et à l’IA.</p><p>Mon ambition est de devenir un développeur capable de résoudre des problèmes concrets.</p>
+        </div>
+        <a href="#contact" class="btn-p mt-7 inline-flex"><i class="fas fa-paper-plane"></i> Me contacter</a>
+      </div>
+
+      <div class="rvr grid grid-cols-2 gap-4">
+        <div class="card p-5">
+          <div class="ib mb-3"><i class="fas fa-graduation-cap"></i></div>
+          <div class="font-display font-bold text-base">Génie Informatique</div>
+          <div class="text-sm mt-0.5">Licence 4 — En cours</div>
+        </div>
+        <div class="card p-5">
+          <div class="ib mb-3"><i class="fas fa-shield-halved"></i></div>
+          <div class="font-display font-bold text-base">Cybersécurité</div>
+          <div class="text-sm mt-0.5">Domaine d’intérêt</div>
+        </div>
+        <div class="card p-5">
+          <div class="ib mb-3"><i class="fas fa-database"></i></div>
+          <div class="font-display font-bold text-base">Big Data</div>
+          <div class="text-sm mt-0.5">Analyse de données massives</div>
+        </div>
+        <div class="card p-5">
+          <div class="ib mb-3"><i class="fas fa-robot"></i></div>
+          <div class="font-display font-bold text-base">IA Générative</div>
+          <div class="text-sm mt-0.5">Usage complémentaire</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ======================================================
+     PARCOURS ACADÉMIQUE
+====================================================== -->
+<div class="sec-div"></div>
+<section id="parcours" class="py-24 slt">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="text-center mb-14 rv">
+      <div class="slabel mb-4 justify-center">Éducation</div>
+      <h2 class="font-display font-bold text-4xl sm:text-5xl">
+        Parcours <span class="gt">Académique</span>
+      </h2>
+    </div>
+
+    <div class="max-w-3xl mx-auto">
+      <!-- Bac highlight card -->
+      <div class="card p-6 mb-8 rv">
+        <div class="flex flex-col sm:flex-row items-start sm:items-center gap-4">
+          <div class="ib flex-shrink-0">
+            <i class="fas fa-award text-xl "></i>
+          </div>
+          <div class="flex-1">
+            <div class="flex flex-wrap items-center gap-3 mb-1">
+              <span class="font-display font-bold text-lg">Baccalauréat Sciences Mathématiques</span>
+              <span class="badge badge-sky text-xs"><i class="fas fa-star"></i> Mention</span>
+            </div>
+            <p class="text-sm">Filière scientifique — spécialité mathématiques</p>
+            <div class="mt-2 flex items-center gap-2">
+              <span class="text-sm">Moyenne :</span>
+              <span class="font-display font-bold text-2xl gt">15,69<span class="font-normal text-sm"> / 20</span></span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Timeline -->
+      <div class="pl-8 relative">
+        <div class="tl-line"></div>
+        <div class="space-y-5">
+
+          <div class="tl-item relative rv d3">
+            <div class="card p-5">
+              <div class="flex flex-wrap justify-between items-start gap-2 mb-1">
+                <span class="font-display font-bold">Licence 4 — Génie Informatique/ Génie Logiciel</span>
+                <span class="badge text-xs">En cours</span>
+              </div>
+              <h4 class="font-display font-bold text-sm mt-4 mb-2">Formation suivie actuellement</h4><div class="fgrid"><div class="fcard"><span class=logos><img class="logo" src="https://logotyp.us/file/cisco.svg" alt="Logo Cisco" loading="lazy" onerror="this.remove()"></span><div><strong>Réseaux informatiques</strong><br>formation CCNA sur Cisco Networking Academy (NetAcad)</div></div></div><h4 class="font-display font-bold text-sm mt-4 mb-2">Compétences travaillées</h4><div class="fgrid"><div class="fcard"><div><strong>Réseaux</strong><br>pratique avec Cisco Packet Tracer</div></div><div class="fcard"><span class=logos><img class="logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/csharp/csharp-original.svg" alt="Logo C#" loading="lazy" onerror="this.remove()"></span><div><strong>Développement logiciel</strong><br>programmation en C#</div></div><div class="fcard"><span class=logos><img class="logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/linux/linux-original.svg" alt="Logo Linux" loading="lazy" onerror="this.remove()"><img class="logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/ubuntu/ubuntu-plain.svg" alt="Logo Ubuntu" loading="lazy" onerror="this.remove()"></span><div><strong>Systèmes d’exploitation</strong><br>Linux, Ubuntu et Kali Linux</div></div><div class="fcard"><span class=logos><img class="logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" alt="Logo Python" loading="lazy" onerror="this.remove()"></span><div><strong>Programmation</strong><br>Python</div></div><div class="fcard"><span class=logos><img class="logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/mysql/mysql-original.svg" alt="Logo MySQL" loading="lazy" onerror="this.remove()"></span><div><strong>Bases de données</strong><br>SQL et MySQL</div></div><div class="fcard"><span class=logos><img class="logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/git/git-original.svg" alt="Logo Git" loading="lazy" onerror="this.remove()"><img class="logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/github/github-original.svg" alt="Logo GitHub" loading="lazy" onerror="this.remove()"></span><div><strong>Gestion de versions</strong><br>Git et GitHub</div></div></div>
+            </div>
+          </div>
+
+          <div class="tl-item relative rv d1">
+            <div class="card p-5">
+              <div class="flex flex-wrap justify-between items-start gap-2 mb-1">
+                <span class="font-display font-bold">Licence 3 — Génie Informatique</span>
+                <span class="badge text-xs">Validée</span>
+              </div>
+              <p class="text-sm">Approfondissement en systèmes, réseaux, développement logiciel et technologies avancées de l'information.</p>
+            </div>
+
+          </div>
+          <div class="tl-item relative rv d2">
+            <div class="card p-5">
+              <div class="flex flex-wrap justify-between items-start gap-2 mb-1">
+                <span class="font-display font-bold">Licence 2 — Génie Informatique</span>
+                <span class="badge text-xs">Validée</span>
+              </div>
+              <p class="text-sm">Bases solides en algorithmique, structures de données, bases de données, réseaux et développement orienté objet.</p>
+            </div>
+          </div>
+
+          <div class="tl-item relative rv d3">
+            <div class="card p-5">
+              <div class="flex flex-wrap justify-between items-start gap-2 mb-1">
+                <span class="font-display font-bold">Licence 1 — Génie Informatique</span>
+                <span class="badge text-xs">Validée</span>
+              </div>
+              <p class="text-sm">Fondamentaux de l'informatique, logique mathématique, introduction à la programmation et aux systèmes d'exploitation.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ======================================================
+     FORMATIONS COMPLÉMENTAIRES
+====================================================== -->
+<div class="sec-div"></div>
+<section id="formations" class="py-24 ">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="text-center mb-14 rv">
+      <div class="slabel mb-4 justify-center">Apprentissages</div>
+      <h2 class="font-display font-bold text-4xl sm:text-5xl">
+        Formations <span class="gt">Complémentaires</span>
+      </h2>
+    </div>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="card p-6 rv d1">
+        <div class="ib mb-4"><i class="fas fa-chart-bar"></i></div>
+        <h3 class="font-display font-bold mb-2">Analyse des Données Massives</h3>
+        <p class="text-sm leading-relaxed">Introduction aux concepts du Big Data, traitement de données volumineuses, outils d'analyse et visualisation des données.</p>
+      </div>
+      <div class="card p-6 rv d2">
+        <div class="ib mb-4"><i class="fab fa-java"></i></div>
+        <h3 class="font-display font-bold mb-2"><span class="logos"><img class="logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/java/java-original.svg" alt="Logo Java" loading="lazy" onerror="this.remove()"></span> Java</h3>
+        <p class="text-sm leading-relaxed">Programmation orientée objet, héritage, interfaces, collections et gestion des exceptions.</p>
+      </div>
+      <div class="card p-6 rv d3">
+        <div class="ib mb-4"><i class="fab fa-php"></i></div>
+        <h3 class="font-display font-bold mb-2"><span class="logos"><img class="logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/php/php-original.svg" alt="Logo PHP" loading="lazy" onerror="this.remove()"></span> PHP</h3>
+        <p class="text-sm leading-relaxed">Développement web côté serveur, gestion de formulaires, sessions et interactions avec les bases de données.</p>
+      </div>
+      <div class="card p-6 rv d1">
+        <div class="ib mb-4"><i class="fas fa-database"></i></div>
+        <h3 class="font-display font-bold mb-2">SQL</h3>
+        <p class="text-sm leading-relaxed">Bases de données relationnelles, requêtes complexes, jointures, procédures stockées et optimisation.</p>
+      </div>
+      <div class="card p-6 rv d2">
+        <div class="ib mb-4"><i class="fas fa-layer-group"></i></div>
+        <h3 class="font-display font-bold mb-2">Oracle APEX</h3>
+        <p class="text-sm leading-relaxed">Développement d'applications web low-code, création d'interfaces interactives connectées à des bases Oracle.</p>
+      </div>
+      <div class="card p-6 rv d3">
+        <div class="ib mb-4"><i class="fas fa-microchip"></i></div>
+        <h3 class="font-display font-bold mb-2">Circuits Logiques</h3>
+        <p class="text-sm leading-relaxed">Portes logiques, algèbre booléenne, bascules, compteurs et conception de circuits combinatoires.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ======================================================
+     COMPÉTENCES TECHNIQUES
+====================================================== -->
+<div class="sec-div"></div>
+<section id="competences" class="py-20 "><div class="max-w-6xl mx-auto px-6"><h2 class="font-display font-bold text-3xl sm:text-4xl mb-8">Compétences techniques</h2><p class="mb-6">Technologies abordées dans mon parcours, avec des niveaux différents selon les outils. Je continue de progresser.</p><div class="grid md:grid-cols-2 gap-4"><div class="card p-6"><h3 class="font-display font-bold text-lg mb-3">Développement</h3><div class="flex flex-wrap gap-2"><span class="stag">HTML</span><span class="stag">CSS / Tailwind</span><span class="stag">JavaScript</span><span class="stag">Python</span><span class="stag">PHP</span><span class="stag">Java</span><span class="stag">Programmation orientée objet</span><span class="stag">Algorithmique</span><span class="stag">C# (en formation)</span><span class="stag">Git</span><span class="stag">Structures de données</span></div></div><div class="card p-6"><h3 class="font-display font-bold text-lg mb-3">Données</h3><div class="flex flex-wrap gap-2"><span class="stag">SQL</span><span class="stag">MySQL</span><span class="stag">Oracle APEX</span><span class="stag">Analyse de données</span><span class="stag">Big Data</span></div></div><div class="card p-6"><h3 class="font-display font-bold text-lg mb-3">Systèmes et réseaux</h3><div class="flex flex-wrap gap-2"><span class="stag">Windows</span><span class="stag">Linux</span><span class="stag">Ubuntu</span><span class="stag">Kali Linux</span><span class="stag">CCNA (en formation)</span><span class="stag">Cisco Packet Tracer</span><span class="stag">Réseaux TCP/IP</span><span class="stag">Cybersécurité</span></div></div><div class="card p-6"><h3 class="font-display font-bold text-lg mb-3">Outils informatiques</h3><div class="flex flex-wrap gap-2"><span class="stag">GitHub</span><span class="stag">VS Code</span><span class="stag">Microsoft Office</span><span class="stag">Excel</span></div></div></div></div></section>
+
+
+<!-- ======================================================
+     IA GÉNÉRATIVE
+====================================================== -->
+<div class="sec-div"></div>
+<section id="ia" class="py-24 ">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="text-center mb-14 rv">
+      <div class="slabel mb-4 justify-center">Technologie de demain</div>
+      <h2 class="font-display font-bold text-4xl sm:text-5xl">
+        Intelligence Artificielle <span class="gt">Générative</span>
+      </h2>
+    </div>
+
+    <div class="grid lg:grid-cols-2 gap-12 items-start">
+      <div class="rvl">
+        <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full mb-5 text-sm font-medium">
+          <i class="fas fa-robot text-sm"></i>
+          Une compétence complémentaire
+        </div>
+        <p class="leading-relaxed mb-6">J’utilise et j’explore des outils d’IA générative pour la rédaction, la recherche, les visuels, la vidéo, la musique et la conception de contenus.</p>
+        <div class="grid grid-cols-2 gap-2">
+          <div class="flex items-center gap-2 text-sm"><i class="fas fa-check-circle text-xs"></i> Création de logos avec l'IA</div>
+          <div class="flex items-center gap-2 text-sm"><i class="fas fa-check-circle text-xs"></i> Création de flyers avec l'IA</div>
+          <div class="flex items-center gap-2 text-sm"><i class="fas fa-check-circle text-xs"></i> Création de CV professionnels</div>
+          <div class="flex items-center gap-2 text-sm"><i class="fas fa-check-circle text-xs"></i> Génération d'images</div>
+          <div class="flex items-center gap-2 text-sm"><i class="fas fa-check-circle text-xs"></i> Génération de vidéos</div>
+          <div class="flex items-center gap-2 text-sm"><i class="fas fa-check-circle text-xs"></i> Génération de musique</div>
+          <div class="flex items-center gap-2 text-sm"><i class="fas fa-check-circle text-xs"></i> Recherche d'outils IA</div>
+          <div class="flex items-center gap-2 text-sm"><i class="fas fa-check-circle text-xs"></i> Outils explorés</div>
+        </div>
+      </div>
+      <div class="rvr">
+        <p class="text-xs uppercase tracking-widest font-semibold mb-3">Outils IA utilisés</p>
+        <div class="flex flex-wrap gap-2 mb-6">
+          <span class="badge badge-sky"><i class="fas fa-robot"></i> ChatGPT</span>
+          <span class="badge badge-sky"><i class="fas fa-robot"></i> Claude</span>
+          <span class="badge badge-sky"><i class="fas fa-robot"></i> Gemini</span>
+          <span class="badge badge-sky"><i class="fas fa-robot"></i> Perplexity</span>
+          <span class="badge badge-sky"><i class="fas fa-image"></i> Leonardo AI</span>
+          <span class="badge badge-sky"><i class="fas fa-image"></i> Midjourney</span>
+          <span class="badge badge-sky"><i class="fas fa-palette"></i> Canva AI</span>
+          <span class="badge badge-sky"><i class="fas fa-music"></i> Suno AI</span>
+          <span class="badge badge-sky"><i class="fas fa-microphone"></i> ElevenLabs</span>
+          <span class="badge badge-sky"><i class="fas fa-display"></i> Gamma</span>
+          <span class="badge badge-sky"><i class="fas fa-book-open"></i> NotebookLM</span>
+        </div>
+        <p class="text-xs uppercase tracking-widest font-semibold mb-3">Outils informatiques</p>
+        <div class="flex flex-wrap gap-2">
+          <span class="badge"><i class="fab fa-github"></i> GitHub</span>
+          <span class="badge"><i class="fas fa-code"></i> VS Code</span>
+          <span class="badge"><i class="fab fa-microsoft"></i> Microsoft Office</span>
+          <span class="badge"><i class="fas fa-file-excel"></i> Excel</span>
+          <span class="badge"><i class="fab fa-windows"></i> Windows</span>
+          <span class="badge"><i class="fab fa-linux"></i> Linux</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ======================================================
+     QUALITÉS PROFESSIONNELLES
+====================================================== -->
+<div class="sec-div"></div>
+<section id="qualites" class="py-20 "><div class="max-w-6xl mx-auto px-6"><h2 class="font-display font-bold text-3xl sm:text-4xl mb-8">Compétences professionnelles et personnelles</h2><div class="grid md:grid-cols-2 gap-4"><div class="card p-6"><h3 class="font-display font-bold text-lg mb-3">Communication et relations</h3><div class="flex flex-wrap gap-2"><span class="stag">Communication orale et écrite</span><span class="stag">Prise de parole</span><span class="stag">Présentation de projets</span><span class="stag">Écoute active</span><span class="stag">Travail en équipe</span></div></div><div class="card p-6"><h3 class="font-display font-bold text-lg mb-3">Organisation et leadership</h3><div class="flex flex-wrap gap-2"><span class="stag">Organisation d’activités</span><span class="stag">Coordination</span><span class="stag">Gestion du temps</span><span class="stag">Initiative</span><span class="stag">Sens des responsabilités</span></div></div><div class="card p-6"><h3 class="font-display font-bold text-lg mb-3">Réflexion et créativité</h3><div class="flex flex-wrap gap-2"><span class="stag">Esprit d’analyse</span><span class="stag">Esprit critique</span><span class="stag">Créativité</span><span class="stag">Résolution de problèmes</span><span class="stag">Adaptabilité</span><span class="stag">Apprentissage autonome</span><span class="stag">Curiosité intellectuelle</span><span class="stag">Rigueur</span></div></div><div class="card p-6"><h3 class="font-display font-bold text-lg mb-3">Entrepreneuriat</h3><div class="flex flex-wrap gap-2"><span class="stag">Identification de problèmes</span><span class="stag">Compréhension des utilisateurs</span><span class="stag">Valorisation de projet</span><span class="stag">Initiation à la gestion de projet</span><span class="stag">Communication numérique</span></div></div></div></div></section>
+
+
+<!-- ======================================================
+     RÉALISATIONS
+====================================================== -->
+<div class="sec-div"></div>
+<section id="projets" class="py-20 "><div class="max-w-6xl mx-auto px-6"><h2 class="font-display font-bold text-3xl sm:text-4xl mb-8">Mes projets</h2><div class="flex flex-wrap gap-2 mb-6" role="group" aria-label="Filtrer les projets"><button type="button" class="fbtn" data-f="all" aria-pressed="true">Tous</button><button type="button" class="fbtn" data-f="app" aria-pressed="false">Applications</button><button type="button" class="fbtn" data-f="web" aria-pressed="false">Web</button></div><article class="proj feat" data-c="app"><span class="badge">Application de rencontre · Démonstration non publique</span><h3 class="font-display font-bold my-4">Yémèye</h3><p class="mb-3">Une application de rencontre pour les personnes célibataires à la recherche d’une relation amoureuse.</p><p class="mb-3"><strong>Besoin visé :</strong> simplifier la découverte de nouveaux profils et favoriser les connexions entre personnes souhaitant construire une relation.</p><p>Aucune démonstration publique pour le moment.</p></article>
+<article class="proj" data-c="web"><span class="badge">En ligne · évolutif</span><h3 class="font-display font-bold text-2xl my-3">Portfolio personnel</h3><p class="mb-3">Conception, développement, intégration et déploiement sur Vercel. Un projet que je continue d’améliorer.</p><div class="flex flex-wrap gap-2"><span class="stag">HTML</span><span class="stag">CSS</span><span class="stag">Tailwind</span><span class="stag">JavaScript</span><span class="stag">PWA</span></div><a class="btn-o mt-4" href="https://victor-camara.vercel.app/">Voir le site</a></article></div></section><section id="services" class="py-20 slt"><div class="max-w-6xl mx-auto px-6"><h2 class="font-display font-bold text-3xl sm:text-4xl mb-8">Mes services</h2><div class="grid md:grid-cols-2 gap-4"><div class="card p-6"><h3 class="font-display font-bold text-lg mb-3">Sites web</h3><p>Sites vitrines, portfolios personnels et sites professionnels.</p></div><div class="card p-6"><h3 class="font-display font-bold text-lg mb-3">Applications web</h3><p>Applications de gestion, tableaux de bord et plateformes, selon un périmètre défini ensemble.</p></div><div class="card p-6"><h3 class="font-display font-bold text-lg mb-3">Mobile</h3><p>Conception d’interfaces mobiles.</p></div><div class="card p-6"><h3 class="font-display font-bold text-lg mb-3">Bases de données</h3><p>Modélisation, conception, structuration et gestion des données.</p></div></div><p class="mt-8 mb-3 text-xl font-display">Vous avez un projet numérique ? Discutons-en.</p><a href="#contact" class="btn-p">Me contacter</a></div></section><section id="experiences" class="py-20 "><div class="max-w-6xl mx-auto px-6"><h2 class="font-display font-bold text-3xl sm:text-4xl mb-8">Expériences et engagements</h2><div class="grid md:grid-cols-2 gap-4"><div class="card p-6"><h3 class="font-display font-bold text-lg mb-3">Football universitaire</h3><p>Gardien titulaire de l’équipe de l’Institut Polytechnique l’année précédente : discipline, responsabilité et esprit d’équipe.</p></div><div class="card p-6"><h3 class="font-display font-bold text-lg mb-3">Activités au lycée</h3><p>Implication dans l’organisation et la coordination d’activités sportives et culturelles.</p></div></div></div></section>
+
+
+<!-- ======================================================
+     VEILLE TECHNOLOGIQUE
+====================================================== -->
+<div class="sec-div"></div>
+<section id="veille" class="py-20 slt">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="card p-8 lg:p-12 rv">
+      <div class="grid lg:grid-cols-2 gap-10 items-center">
+        <div>
+          <div class="slabel mb-3">Curiosité permanente</div>
+          <h2 class="font-display font-bold text-3xl sm:text-4xl mb-4">
+            Veille <span class="gt">Technologique</span>
+          </h2>
+          <div class="dv mb-5"></div>
+          <p class="leading-relaxed">Je réalise une veille régulière sur les nouvelles technologies, la cybersécurité, les données massives (Big Data), le développement logiciel et l'intelligence artificielle afin de suivre les évolutions du secteur numérique.</p>
+        </div>
+        <div class="grid grid-cols-2 gap-3">
+          <div class="flex items-center gap-3 p-3 rounded-xl ">
+            <i class="fas fa-shield-halved w-5 text-center"></i>
+            <span class="text-sm font-medium">Cybersécurité</span>
+          </div>
+          <div class="flex items-center gap-3 p-3 rounded-xl ">
+            <i class="fas fa-database w-5 text-center"></i>
+            <span class="text-sm font-medium">Big Data</span>
+          </div>
+          <div class="flex items-center gap-3 p-3 rounded-xl ">
+            <i class="fas fa-code w-5 text-center"></i>
+            <span class="text-sm font-medium">Développement</span>
+          </div>
+          <div class="flex items-center gap-3 p-3 rounded-xl ">
+            <i class="fas fa-robot w-5 text-center"></i>
+            <span class="text-sm font-medium">Intelligence artificielle</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ======================================================
+     CERTIFICATIONS
+====================================================== -->
+<div class="sec-div"></div>
+<section id="certifications" class="py-24 ">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="text-center mb-14 rv">
+      <div class="slabel mb-4 justify-center">Accréditations</div>
+      <h2 class="font-display font-bold text-4xl sm:text-5xl">
+        <span class="gt">Certifications</span>
+      </h2>
+      <p class="mt-3 text-sm max-w-md mx-auto">Certification obtenue au cours de mon parcours.</p>
+    </div>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+      
+      <div class="cert-card rv d1">
+        <div class="cert-head">
+          <div class="flex justify-between items-start mb-4">
+            <div class="cert-icon">
+              <i class="fas fa-laptop  text-xl"></i>
+            </div>
+            <span class="cert-lbl"><i class="fas fa-check-circle"></i> Obtenue</span>
+          </div>
+          <h3 class="font-display font-bold text-lg leading-tight relative z-10">
+            Certification en Informatique de Base
+          </h3>
+          <p class="text-sm mt-1 relative z-10">INFO-Tech Store</p>
+        </div>
+        <div class="p-6">
+          <p class="text-sm leading-relaxed mb-5">
+            Formation pratique ayant permis l'acquisition de solides bases en informatique et dans l'utilisation professionnelle des outils bureautiques.
+          </p>
+          <p class="text-xs uppercase tracking-widest font-semibold mb-3">Compétences acquises</p>
+          <div class="flex flex-wrap gap-2">
+            <span class="stag"><i class="fab fa-windows"></i> Windows</span>
+            <span class="stag"><i class="fas fa-file-word"></i> Microsoft Word</span>
+            <span class="stag"><i class="fas fa-file-excel"></i> Excel</span>
+            <span class="stag"><i class="fas fa-file-powerpoint"></i> PowerPoint</span>
+            <span class="stag"><i class="fas fa-folder-open"></i> Gestion de fichiers</span>
+            <span class="stag"><i class="fas fa-globe"></i> Navigation Internet</span>
+            <span class="stag"><i class="fas fa-desktop"></i> Bureautique</span>
+          </div>
+        </div>
+      </div>
+
+      
+      
+
+      
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ======================================================
+     LANGUES & CENTRES D'INTÉRÊT
+====================================================== -->
+<div class="sec-div"></div>
+<section id="langues" class="py-24 slt">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="grid lg:grid-cols-2 gap-12">
+      <!-- Langues -->
+      <div class="rvl">
+        <div class="slabel mb-4">Communication</div>
+        <h2 class="font-display font-bold text-4xl mb-8"><span class="gt">Langues</span></h2>
+        <div class="space-y-4">
+          <div class="card p-5">
+            <div class="flex justify-between items-center mb-3">
+              <div class="flex items-center gap-3">
+                <span class="text-2xl">🇫🇷</span>
+                <div>
+                  <div class="font-display font-bold">Français</div>
+                  <div class="text-xs">Niveau avancé</div>
+                </div>
+              </div>
+              <span class="badge badge-sky text-xs">Avancé</span>
+            </div>
+            
+          </div>
+          <div class="card p-5">
+            <div class="flex justify-between items-center mb-3">
+              <div class="flex items-center gap-3">
+                <span class="text-2xl">🇬🇧</span>
+                <div>
+                  <div class="font-display font-bold">Anglais</div>
+                  <div class="text-xs">Niveau débutant</div>
+                </div>
+              </div>
+              <span class="badge text-xs">Débutant</span>
+            </div>
+            
+          </div>
+        </div>
+      </div>
+
+      <!-- Centres d'intérêt -->
+      <div class="rvr">
+        <div class="slabel mb-4">Passions</div>
+        <h2 class="font-display font-bold text-4xl mb-8">Centres d'<span class="gt">Intérêt</span></h2>
+        <div class="flex flex-wrap gap-3">
+          <div class="card flex items-center gap-2 px-4 py-2.5"><i class="fas fa-futbol"></i><span class="text-sm font-medium">Sport</span></div>
+          <div class="card flex items-center gap-2 px-4 py-2.5"><i class="fas fa-music"></i><span class="text-sm font-medium">Musique</span></div>
+          <div class="card flex items-center gap-2 px-4 py-2.5"><i class="fas fa-laptop-code"></i><span class="text-sm font-medium">Informatique</span></div>
+          <div class="card flex items-center gap-2 px-4 py-2.5"><i class="fas fa-robot"></i><span class="text-sm font-medium">Intelligence artificielle</span></div>
+          <div class="card flex items-center gap-2 px-4 py-2.5"><i class="fas fa-microchip"></i><span class="text-sm font-medium">Technologies numériques</span></div>
+          <div class="card flex items-center gap-2 px-4 py-2.5"><i class="fas fa-rss"></i><span class="text-sm font-medium">Veille technologique</span></div>
+          <div class="card flex items-center gap-2 px-4 py-2.5"><i class="fas fa-desktop"></i><span class="text-sm font-medium">Travail sur ordinateur</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ======================================================
+     CONTACT
+====================================================== -->
+<div class="sec-div"></div>
+<section id="contact" class="py-24 ">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="text-center mb-14 rv">
+      <div class="slabel mb-4 justify-center">Discutons</div>
+      <h2 class="font-display font-bold text-4xl sm:text-5xl">
+        Me <span class="gt">Contacter</span>
+      </h2>
+    </div>
+
+    <div class="grid lg:grid-cols-2 gap-12">
+
+      <!-- Infos contact -->
+      <div class="rvl">
+        <p class="leading-relaxed mb-8">
+          Une idée, une collaboration ou un projet à réaliser ? Contactez-moi, discutons de vos besoins et voyons comment construire une solution adaptée. Je serai ravi de vous répondre dans les meilleurs délais.
+        </p>
+        <div class="space-y-3">
+          <!-- Localisation -->
+          <div class="crow">
+            <div class="ib"><i class="fas fa-map-marker-alt"></i></div>
+            <div>
+              <div class="text-xs uppercase tracking-widest font-semibold mb-0.5">Localisation</div>
+              <div class="text-sm font-medium">Conakry, Guinée</div>
+            </div>
+          </div>
+          <!-- Téléphone -->
+          <a href="tel:+224625271046" class="crow">
+            <div class="ib"><i class="fas fa-phone"></i></div>
+            <div>
+              <div class="text-xs uppercase tracking-widest font-semibold mb-0.5">Téléphone</div>
+              <div class="text-sm font-medium">+224 625 27 10 46</div>
+            </div>
+          </a>
+          <!-- E-mail -->
+          <a href="mailto:victorcamara.tech@gmail.com" class="crow">
+            <div class="ib"><i class="fas fa-envelope"></i></div>
+            <div>
+              <div class="text-xs uppercase tracking-widest font-semibold mb-0.5">E-mail</div>
+              <div class="text-sm font-medium">victorcamara.tech@gmail.com</div>
+            </div>
+          </a>
+          <!-- GitHub -->
+          <a href="https://github.com/victorcamara2003" target="_blank" rel="noopener" class="crow">
+            <div class="ib"><i class="fab fa-github"></i></div>
+            <div>
+              <div class="text-xs uppercase tracking-widest font-semibold mb-0.5">GitHub</div>
+              <div class="text-sm font-medium">github.com/victorcamara2003</div>
+            </div>
+          </a>
+          <!-- LinkedIn -->
+          <a href="https://www.linkedin.com/in/victor-camara-2818a3352" target="_blank" rel="noopener" class="crow">
+            <div class="ib"><i class="fab fa-linkedin-in"></i></div>
+            <div>
+              <div class="text-xs uppercase tracking-widest font-semibold mb-0.5">LinkedIn</div>
+              <div class="text-sm font-medium">linkedin.com/in/victor-camara-2818a3352</div>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <!-- Formulaire -->
+      <div class="rvr">
+<form id="cform" novalidate class="space-y-4">
+          <!-- Honeypot anti-spam -->
+          <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" />
+
+          <div>
+            <label class="flabel" for="fname">Nom complet <span>*</span></label>
+            <input type="text" id="fname" name="name" class="finput" placeholder="Votre nom complet" autocomplete="name" />
+            <span class=" text-xs mt-1 hidden" id="e-name"><i class="fas fa-exclamation-circle mr-1"></i>Veuillez entrer votre nom.</span>
+          </div>
+          <div>
+            <label class="flabel" for="femail">Adresse e-mail <span>*</span></label>
+            <input type="email" id="femail" name="email" class="finput" placeholder="votre@email.com" autocomplete="email" />
+            <span class=" text-xs mt-1 hidden" id="e-email"><i class="fas fa-exclamation-circle mr-1"></i>Veuillez entrer un e-mail valide.</span>
+          </div>
+          <div>
+            <label class="flabel" for="fsubject">Sujet <span>*</span></label>
+            <input type="text" id="fsubject" name="subject" class="finput" placeholder="Objet de votre message" />
+            <span class=" text-xs mt-1 hidden" id="e-subject"><i class="fas fa-exclamation-circle mr-1"></i>Veuillez entrer un sujet.</span>
+          </div>
+          <div>
+            <label class="flabel" for="fmsg">Message <span>*</span></label>
+            <textarea id="fmsg" name="message" rows="5" class="finput resize-none" placeholder="Votre message..."></textarea>
+            <span class=" text-xs mt-1 hidden" id="e-msg"><i class="fas fa-exclamation-circle mr-1"></i>Veuillez entrer un message.</span>
+          </div>
+          <button type="submit" id="sbtn" class="btn-p w-full justify-center">
+            <i class="fas fa-paper-plane" id="sbtn-icon"></i>
+            <span id="sbtn-txt">Envoyer le message</span>
+          </button>
+          <div id="fs-ok" class="hidden p-4 rounded-xl text-center text-sm font-medium">
+            <i class="fas fa-check-circle mr-2"></i>Message envoyé. Je vous répondrai bientôt.
+          </div>
+          <div id="fs-err" class="hidden p-4 rounded-xl text-center text-sm font-medium">
+            <i class="fas fa-exclamation-circle mr-2"></i>L’envoi a échoué. Réessayez ou écrivez-moi directement par e-mail.
+<span id="fs-why"></span> <a id="fs-mail" href="mailto:victorcamara.tech@gmail.com" style="text-decoration:underline">Envoyer par e-mail</a>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ======================================================
+     FOOTER
+====================================================== -->
+<footer class="py-10">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="flex flex-col sm:flex-row items-center justify-between gap-6">
+
+      <!-- Brand -->
+      <div class="text-center sm:text-left">
+        <div class="font-display font-extrabold text-xl mb-1">
+          Victor<span>.</span>
+        </div>
+        <p class="text-xs italic">
+          "Construire aujourd'hui les compétences numériques de demain."
+        </p>
+      </div>
+
+      <!-- Copy -->
+      <p class="text-sm">
+        Victor Camara &copy; 2026
+      </p>
+
+      <!-- Social icons -->
+      <div class="flex gap-2">
+        <a href="https://github.com/victorcamara2003" target="_blank" rel="noopener"
+           title="GitHub"
+           class="w-10 h-10 rounded-lg flex items-center justify-center transition-all"
+          >
+          <i class="fab fa-github"></i>
+        </a>
+        <a href="https://www.linkedin.com/in/victor-camara-2818a3352" target="_blank" rel="noopener"
+           title="LinkedIn"
+           class="w-10 h-10 rounded-lg flex items-center justify-center transition-all"
+          >
+          <i class="fab fa-linkedin-in"></i>
+        </a>
+        <a href="mailto:victorcamara.tech@gmail.com"
+           title="E-mail"
+           class="w-10 h-10 rounded-lg flex items-center justify-center transition-all"
+          >
+          <i class="fas fa-envelope"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+<nav class="flinks" aria-label="Pied de page"><a href="#profil">À propos</a><a href="#projets">Projets</a><a href="#services">Services</a><a href="#contact">Contact</a></nav>
+</footer>
+
+
+<!-- Back to top -->
+<button id="btt" aria-label="Retour en haut"><i class="fas fa-chevron-up text-sm"></i></button>
+
+<!-- ============================================================
+     BANNIÈRE D'INSTALLATION iOS / SAFARI
+     Safari n'a pas d'invite native « Ajouter à l'écran d'accueil »
+     déclenchable par JS — on affiche donc des instructions manuelles.
+============================================================ -->
+<div id="ios-install-hint" role="dialog" aria-label="Installer l'application">
+  <div>
+    <i class="fas fa-mobile-screen-button "></i>
+  </div>
+  <div>
+    <p class="font-display font-bold text-sm">Installer l'application</p>
+    <p class="text-xs leading-snug mt-0.5">
+      Appuyez sur <i class="fas fa-arrow-up-from-bracket"></i> puis « Sur l'écran d'accueil »
+    </p>
+  </div>
+  <button id="ios-hint-close" aria-label="Fermer">
+    <i class="fas fa-xmark"></i>
+  </button>
+</div>
+
+
+<!-- ======================================================
+     JAVASCRIPT
+====================================================== -->
+<script>
+/* ---- CV download fix ----
+   GitHub Pages serves files from the repo root.
+   We use a relative path (no leading slash) so it works
+   both locally and on github.io.
+   The JS below adds a runtime check and warns if the file
+   is unreachable so the developer knows to add the PDF.
+*/
+(function() {
+  const cvPath = 'assets/cv/CV_Victor_Camara.pdf';
+  const btns = document.querySelectorAll('[download]');
+  btns.forEach(btn => {
+    // Ensure href is always relative (no double slashes)
+    btn.setAttribute('href', cvPath);
+    btn.addEventListener('click', function(e) {
+      // Verify file accessibility via HEAD request
+      fetch(cvPath, { method: 'HEAD' })
+        .then(res => {
+          if (!res.ok) {
+            e.preventDefault();
+            alert('Le fichier CV n\'est pas encore disponible.\n\nPour activer ce bouton :\n1. Placez votre CV dans assets/cv/\n2. Nommez-le exactement : CV_Victor_Camara.pdf\n3. Publiez sur GitHub Pages.');
+          }
+        })
+        .catch(() => {
+          // fetch may fail for local file:// — allow download anyway
+        });
+    });
+  });
+})();
+
+/* ---- Navbar scroll ---- */
+const nav = document.getElementById('nav');
+const btt = document.getElementById('btt');
+window.addEventListener('scroll', () => {
+  nav.classList.toggle('scr', window.scrollY > 50);
+  btt.classList.toggle('show', window.scrollY > 400);
+  highlightNav();
+}, { passive: true });
+btt.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+/* ---- Mobile menu ---- */
+const ham = document.getElementById('ham');
+const mob = document.getElementById('mob');
+const hb1 = document.getElementById('hb1');
+const hb2 = document.getElementById('hb2');
+const hb3 = document.getElementById('hb3');
+let menuOpen = false;
+ham.addEventListener('click', () => {
+  menuOpen = !menuOpen;
+  mob.style.maxHeight = menuOpen ? mob.scrollHeight + 'px' : '0';
+  hb1.style.transform = menuOpen ? 'rotate(45deg) translate(4px,4px)' : '';
+  hb2.style.opacity  = menuOpen ? '0' : '1';
+  hb3.style.transform = menuOpen ? 'rotate(-45deg) translate(4px,-4px)' : '';
+});
+document.querySelectorAll('.mob-lnk').forEach(l => l.addEventListener('click', () => {
+  menuOpen = false;
+  mob.style.maxHeight = '0';
+  hb1.style.transform = '';
+  hb2.style.opacity = '1';
+  hb3.style.transform = '';
+}));
+
+/* ---- Active nav highlight ---- */
+const sections = document.querySelectorAll('section[id]');
+const navLinks = document.querySelectorAll('.nl:not(.mob-lnk)');
+function highlightNav() {
+  let cur = '';
+  sections.forEach(s => { if (window.scrollY >= s.offsetTop - 130) cur = s.id; });
+  navLinks.forEach(l => l.classList.toggle('act', l.getAttribute('href') === '#' + cur));
+}
+
+/* ---- Scroll reveal ---- */
+const ro = new IntersectionObserver(entries => {
+  entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('in'); });
+}, { threshold: 0.1, rootMargin: '0px 0px -30px 0px' });
+document.querySelectorAll('.rv,.rvl,.rvr').forEach(el => ro.observe(el));
+
+/* ---- Skill bars ---- */
+function buildBars() {
+  document.querySelectorAll('[data-s]').forEach(el => {
+    const n = el.getAttribute('data-s'), p = el.getAttribute('data-p');
+    el.innerHTML =
+      `<div class="flex justify-between mb-1"><span class="text-sm font-medium">${n}</span><span class="text-xs">${p}%</span></div>
+       `;
+  });
+  const so = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) e.target.querySelectorAll('.sbar-fill').forEach(b => setTimeout(() => b.classList.add('go'), 150));
+    });
+  }, { threshold: 0.3 });
+  document.querySelectorAll('.card').forEach(c => so.observe(c));
+}
+buildBars();
+
+// Also animate language bars on scroll
+const langObs = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (e.isIntersecting) e.target.querySelectorAll('.sbar-fill').forEach(b => setTimeout(() => b.classList.add('go'), 200));
+  });
+}, { threshold: 0.4 });
+document.querySelectorAll('#langues .card').forEach(c => langObs.observe(c));
+
+/* ---- Contact form (FormSubmit AJAX) ---- */
+function ve(e) { return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(e); }
+function se(fid, eid, show) {
+  const f = document.getElementById(fid), er = document.getElementById(eid);
+  if (f)  f.classList.toggle('err', show);
+  if (er) er.classList.toggle('hidden', !show);
+}
+/* Live validation */
+['fname','femail','fsubject','fmsg'].forEach(id => {
+  const el = document.getElementById(id);
+  if (!el) return;
+  el.addEventListener('input', () => {
+    if (id === 'femail') se(id, 'e-email', el.value.length > 0 && !ve(el.value));
+    else se(id, 'e-' + id.slice(1), false);
+  });
+});
+/* Submit via AJAX */
+document.getElementById('cform').addEventListener('submit', async function(ev) {
+  ev.preventDefault();
+  const n = document.getElementById('fname').value.trim();
+  const e = document.getElementById('femail').value.trim();
+  const s = document.getElementById('fsubject').value.trim();
+  const m = document.getElementById('fmsg').value.trim();
+  let ok = true;
+  se('fname',   'e-name',    !n);    if (!n) ok = false;
+  se('femail',  'e-email',   !e || !ve(e)); if (!e || !ve(e)) ok = false;
+  se('fsubject','e-subject', !s);    if (!s) ok = false;
+  se('fmsg',    'e-msg',     !m);    if (!m) ok = false;
+  if (ok && document.getElementById('sbtn').disabled) return;
+  if (!ok) {
+    const first = document.querySelector('.finput.err');
+    if (first) first.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    return;
+  }
+  const btn  = document.getElementById('sbtn');
+  const bTxt = document.getElementById('sbtn-txt');
+  const bIco = document.getElementById('sbtn-icon');
+  const fsOk = document.getElementById('fs-ok');
+  const fsEr = document.getElementById('fs-err');
+  btn.disabled = true;
+  bTxt.textContent = 'Envoi en cours…';
+  bIco.className   = 'fas fa-spinner fa-spin';
+  fsOk.classList.add('hidden');
+  fsEr.classList.add('hidden');
+  try {
+    const fd = new FormData();
+    fd.append('name',     n);
+    fd.append('email',    e);
+    fd.append('subject',  s);
+    fd.append('message',  m);
+    fd.append('_subject', 'Nouveau message depuis le portfolio de Victor Camara');
+    fd.append('_captcha', 'false');
+    fd.append('_template','table');
+    const res  = await fetch('https://formsubmit.co/ajax/victorcamara.tech@gmail.com', {
+      method: 'POST', headers: { Accept: 'application/json' }, body: fd, signal: AbortSignal.timeout(20000)
+    });
+    const json = await res.json().catch(() => null);
+    if (res.ok && json && (json.success === 'true' || json.success === true)) {
+      document.getElementById('cform').reset();
+      fsOk.classList.remove('hidden');
+      fsOk.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      btn.disabled = false; bTxt.textContent = 'Envoyer le message'; bIco.className = 'fas fa-paper-plane';
+    } else { throw new Error((json && json.message) || ('Erreur HTTP ' + res.status)); }
+  } catch(err) {
+    console.error('Envoi du formulaire :', err);
+    const why = /activat/i.test(err.message) ? 'Le formulaire attend son activation par le propriétaire du site.'
+      : err.name === 'TimeoutError' ? 'Le service d’envoi ne répond pas.'
+      : err instanceof TypeError ? 'Connexion au service d’envoi impossible.' : 'Le service d’envoi a répondu : ' + err.message;
+    document.getElementById('fs-why').textContent = why;
+    document.getElementById('fs-mail').href = 'mailto:victorcamara.tech@gmail.com?subject=' + encodeURIComponent(s) + '&body=' + encodeURIComponent(m + '\n\n' + n + ' (' + e + ')');
+    fsEr.classList.remove('hidden');
+    fsEr.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    btn.disabled = false; bTxt.textContent = 'Réessayer'; bIco.className = 'fas fa-redo';
+  }
+});
+
+/* ---- Smooth anchor scrolling ---- */
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+  a.addEventListener('click', function(e) {
+    const t = document.querySelector(this.getAttribute('href'));
+    if (t) { e.preventDefault(); t.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+  });
+});
+
+/* ================================================================
+   PWA — Enregistrement du Service Worker + Bouton d'installation
+================================================================ */
+(function () {
+  'use strict';
+
+  /* ---- 1. Enregistrer le Service Worker ---- */
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', function () {
+      navigator.serviceWorker.register('service-worker.js')
+        .then(function (reg) {
+          console.log('[PWA] Service Worker enregistré, scope :', reg.scope);
+        })
+        .catch(function (err) {
+          console.warn('[PWA] Échec d\'enregistrement du Service Worker :', err);
+        });
+    });
+  }
+
+  /* ---- 2. Détection : déjà installée ? ---- */
+  function isStandalone() {
+    return window.matchMedia('(display-mode: standalone)').matches ||
+           window.navigator.standalone === true; /* iOS Safari */
+  }
+
+  /* ---- 3. Android / Chrome / Edge / Samsung Internet : invite native ---- */
+  var deferredPrompt = null;
+  var installWrap = document.getElementById('pwa-install-wrap');
+  var installBtn  = document.getElementById('pwa-install-btn');
+
+  window.addEventListener('beforeinstallprompt', function (e) {
+    e.preventDefault();          /* empêche la mini-infobar automatique */
+    deferredPrompt = e;
+    if (!isStandalone() && installWrap) {
+      installWrap.classList.remove('hidden');
+    }
+  });
+
+  if (installBtn) {
+    installBtn.addEventListener('click', function () {
+      if (!deferredPrompt) return;
+      deferredPrompt.prompt();
+      deferredPrompt.userChoice.then(function (choice) {
+        if (choice.outcome === 'accepted') {
+          console.log('[PWA] Installation acceptée par l\'utilisateur');
+        } else {
+          console.log('[PWA] Installation refusée par l\'utilisateur');
+        }
+        deferredPrompt = null;
+        installWrap.classList.add('hidden');
+      });
+    });
+  }
+
+  /* Masquer le bouton une fois l'app installée (tous navigateurs) */
+  window.addEventListener('appinstalled', function () {
+    if (installWrap) installWrap.classList.add('hidden');
+    var iosHint = document.getElementById('ios-install-hint');
+    if (iosHint) iosHint.classList.remove('show');
+    console.log('[PWA] Application installée avec succès 🎉');
+  });
+
+  /* ---- 4. iOS / Safari : pas d'invite native → bannière d'instructions ---- */
+  function isIos() {
+    return /iphone|ipad|ipod/i.test(window.navigator.userAgent) ||
+           (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1); /* iPadOS */
+  }
+
+  function isSafari() {
+    var ua = window.navigator.userAgent;
+    return /safari/i.test(ua) && !/crios|fxios|chrome|android/i.test(ua);
+  }
+
+  if (isIos() && isSafari() && !isStandalone()) {
+    var seenKey = 'pwa-ios-hint-dismissed';
+    var alreadyDismissed = false;
+    try { alreadyDismissed = sessionStorage.getItem(seenKey) === '1'; } catch (e) {}
+
+    if (!alreadyDismissed) {
+      var hint = document.getElementById('ios-install-hint');
+      var closeBtn = document.getElementById('ios-hint-close');
+      setTimeout(function () {
+        if (hint) hint.classList.add('show');
+      }, 2500);
+      if (closeBtn) {
+        closeBtn.addEventListener('click', function () {
+          hint.classList.remove('show');
+          try { sessionStorage.setItem(seenKey, '1'); } catch (e) {}
+        });
+      }
+    }
+  }
+
+})(); /* fin logique PWA */
+</script>
+<script>
+document.getElementById('theme').onclick=()=>{const d=document.documentElement.dataset;d.theme=d.theme==='dark'?'light':'dark';try{localStorage.setItem('theme',d.theme)}catch(e){}};
+document.querySelectorAll('.fbtn').forEach(b=>b.onclick=()=>{document.querySelectorAll('.fbtn').forEach(x=>x.setAttribute('aria-pressed',x===b));document.querySelectorAll('.proj').forEach(p=>p.hidden=b.dataset.f!=='all'&&p.dataset.c!==b.dataset.f)});
+</script>
+</body>
+</html>
